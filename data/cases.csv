@@ -1,0 +1,31 @@
+﻿case_id,retailer,market,documented_only_in_english
+UKI01,Tesco,United Kingdom,yes
+UKI02,Morrisons,United Kingdom (Great Britain),yes
+UKI03,Asda,United Kingdom,yes
+UKI04,Lidl,Northern Ireland,yes
+UKI05,Lidl,Republic of Ireland,yes
+UKI06,Aldi,Republic of Ireland,yes
+UKI07,SuperValu,Republic of Ireland,yes
+ANA01,Coles,Australia,yes
+ANA05,"Empire Company / Sobeys Inc. (Sobeys, Safeway, IGA, Thrifty Foods, Foodland, FreshCo)",Canada,no
+ANA06,Walmart,United States,yes
+ANA07,Walmart Canada,Canada,yes
+ANA08,New Seasons Market,United States (Oregon/Washington),yes
+EUT01,Carrefour,France,no
+EUT02,Carrefour,Belgium,no
+EUT03,Carrefour,Spain,no
+EUT04,Carrefour,Poland,no
+EUT05,Lidl,Poland,no
+EUT06,Auchan,Poland,no
+EUT07,ALDI,Poland,no
+EUT08,Kaufland,Poland,no
+EUT09,Stokrotka,Poland,no
+EUT10,BILLA (REWE Group),Austria,no
+EUT11,"Gruppo Unicomm (Famila, Emisfero, Emi)",Italy,no
+EUT12,Tesco,Czech Republic,no
+EUT13,Tesco,Slovakia,no
+EUT14,Globus,Czech Republic,no
+EUT15,Kaufland,Slovakia,no
+EUT16,SPAR (Neue Schnellmann Detailhandels AG),Switzerland,no
+EUT17,Bonpreu i Esclat (Grup Bon Preu),Spain (Catalonia),no
+EUT18,"EDEKA (EDEKA-Verbund, independent retailers)",Germany,no
